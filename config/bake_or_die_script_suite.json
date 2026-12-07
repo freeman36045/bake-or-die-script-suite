@@ -1,0 +1,7 @@
+{
+  "package": "bake-or-die-script-suite",
+  "target": "Bake or Die",
+  "version": "v3.4.3",
+  "arch": "x86_64",
+  "salt": "6d3d57"
+}
