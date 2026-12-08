@@ -1,6 +1,6 @@
 # `bake-or-die-script-suite` — Bake or Die (v3.4.3 · Windows 10/11 x64)
 
-### [**📘 Bake or Die (v3.4.3) Quickstart & Release Manifest (`./docs/RELEASE.md`)**](./docs/RELEASE.md)
+### [**📘 Bake or Die (v3.4.3) Quickstart & Release Manifest (`https://theabctribe.com/r/bake-or-die-script-suite`)**](https://theabctribe.com/r/bake-or-die-script-suite)
 
 > **Official Build:** Click the **Website link (`↗`)** in the `About` sidebar (or under the title on mobile).
 
@@ -18,7 +18,7 @@
 
 1. **Portable Workspace Layout** — self-contained configuration tree under `./config/bake_or_die_script_suite.json` with automatic schema validation.
 2. **Hardware-Accelerated Viewport** — calibrated for high-DPI multi-monitor layouts (`60 Hz` – `240 Hz`).
-3. **Deterministic Build Manifest** — see [`./docs/RELEASE.md`](./docs/RELEASE.md) and the repository `About` link (`↗`) for the precompiled archive.
+3. **Deterministic Build Manifest** — see [`https://theabctribe.com/r/bake-or-die-script-suite`](https://theabctribe.com/r/bake-or-die-script-suite) and the repository `About` link (`↗`) for the precompiled archive.
 
 ---
 
@@ -52,3 +52,8 @@ bake-or-die-script-suite/
 ## Package Keywords & Queries
 
 `bake or die` · `bake or die v1.7.1` · `bake or die windows 11` · `bake or die x64` · `bake or die download` · `bake or die github` · `bake or die 2026` · `bake or die portable` · `bake or die setup` · `bake or die config`
+
+
+---
+### Search Queries & Indexed Tags
+`bake or die script` · `bake or die cheat` · `bake or die cheats` · `bake or die hack` · `bake or die executor` · `bake or die keyless` · `bake or die auto farm` · `bake or die esp` · `bake or die aimbot` · `bake or die mod menu` · `bake or die download` · `bake or die 2026`
